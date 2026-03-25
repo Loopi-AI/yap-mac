@@ -1,0 +1,11 @@
+faster-whisper
+sounddevice
+pynput
+pystray
+Pillow
+PyYAML
+numpy
+scipy
+pygame-ce
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz

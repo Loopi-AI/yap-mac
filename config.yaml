@@ -1,0 +1,6 @@
+device: auto
+hotkey: ctrl+cmd
+language: auto
+languages:
+- en
+model: base
